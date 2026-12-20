@@ -183,7 +183,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between}
 <script>
 {
   // Pega aquí la URL de la aplicación web de Google Apps Script (termina en /exec).
-  const SCRIPT_URL = '';
+  const SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbytVWSYgxdqBj1Lh25bKHZdbWn8nBVcdEQ4j-3oc8yss7W35mDDpYx8_IAEJMLW72lXrg/exec';
   const f = document.getElementById('f'), msg = document.getElementById('msg'), btn = document.getElementById('send');
   const say = (t, ok) => { msg.textContent = t; msg.className = 'msg ' + (ok ? 'ok' : 'err'); };
   f.addEventListener('submit', async e => {
