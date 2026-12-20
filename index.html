@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Comilón para locales</title>
+<meta name="claude:search" content="Página de Comilón para restaurantes, cafés y picadas de Chile. Explica cómo la app muestra las ofertas que los locales publican en Instagram a personas cercanas, y tiene un formulario para sumarse gratis a la lista de espera. Diseño de colores planos azul, amarillo y rojo, con una maqueta de teléfono.">
+<meta name="description" content="Comilón muestra las ofertas que publicas en Instagram a la gente que está cerca y con hambre. Súmate gratis a la lista de espera.">
+<meta property="og:title" content="Comilón para locales">
+<meta property="og:description" content="Tus ofertas de Instagram, frente a la gente que está cerca y con hambre. Súmate gratis.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--blue:#1E4FD8;--red:#C62A23;--yel:#F5B800;--bg:light-dark(#fff,#0f1117);--ink:light-dark(#14161F,#f2f3f7);--mut:light-dark(#4A4F5E,#b6bac6);--card:light-dark(#fff,#1a1d27);--line:light-dark(#E4E7EE,#2b2f3b);--soft:light-dark(#FFF8E6,#1d1a10)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:'Space Grotesk',Inter,sans-serif;line-height:1.05;margin:0;letter-spacing:-.02em}
+.wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+a{color:inherit}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.top{background:var(--blue);color:#fff}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:18px 0;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:10px;font:700 24px 'Space Grotesk',sans-serif;text-decoration:none}
+.nav nav{display:flex;gap:18px;flex-wrap:wrap;font-weight:600;font-size:15px}
+.nav nav a{text-decoration:none;opacity:.9}
+.hero{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:40px;align-items:center;padding:40px 0 72px}
+.hero h1{font-size:clamp(38px,6vw,64px)}
+.hero p{font-size:19px;max-width:34em;margin:20px 0 28px;color:#e8eeff}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 28px;border-radius:999px;background:var(--yel);color:#14161F;font:700 18px 'Space Grotesk',sans-serif;text-decoration:none;border:0;cursor:pointer}
+.btn:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid var(--yel);outline-offset:2px}
+.pill{display:inline-block;background:#12308A;color:var(--yel);font-weight:700;font-size:14px;padding:6px 14px;border-radius:999px;margin-bottom:18px}
+.phone{justify-self:center;width:min(320px,100%);background:#14161F;border-radius:40px;padding:14px;box-shadow:0 30px 60px rgba(0,0,0,.35)}
+.screen{background:#fff;color:#14161F;border-radius:28px;padding:20px 16px;display:flex;flex-direction:column;gap:12px}
+.screen small{color:#5B6070;font-weight:600}
+.sc-title{font:700 22px 'Space Grotesk',sans-serif}
+.offer{border:2px solid #E4E7EE;border-radius:18px;padding:12px;display:flex;gap:12px;align-items:center}
+.offer.top1{border-color:var(--blue)}
+.pct{flex:none;width:56px;height:56px;border-radius:14px;background:var(--yel);display:grid;place-items:center;font:700 18px 'Space Grotesk',sans-serif}
+.offer b{display:block;font-size:15px}
+.offer span{font-size:13px;color:#5B6070}
+.tag{display:inline-block;font-size:11px;font-weight:700;color:#fff;background:var(--red);border-radius:6px;padding:2px 7px;margin-top:4px}
+@media(max-width:820px){.hero{grid-template-columns:minmax(0,1fr);padding-bottom:56px}}
+</style>
+<header class="top">
+<div class="wrap">
+<div class="nav">
+<a class="brand" href="#">
+<svg width="40" height="40" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="12" fill="none" stroke="#fff" stroke-width="6"/><g stroke="#fff" stroke-width="2.6" stroke-linecap="round" fill="none"><line x1="8.5" y1="7" x2="8.5" y2="41"/><line x1="6" y1="7" x2="6" y2="16"/><line x1="11" y1="7" x2="11" y2="16"/></g><path d="M41 41 L41 7 Q36.5 11 36.5 20 L41 20 Z" fill="#fff" stroke="#fff" stroke-width="2.6" stroke-linejoin="round"/></svg>
+Comilón</a>
+<nav aria-label="Secciones"><a href="#como">Cómo funciona</a><a href="#beneficios">Beneficios</a><a href="#inscribete">Inscríbete</a></nav>
+</div>
+<div class="hero">
+<div>
+<span class="pill">Para restaurantes, cafés y picadas</span>
+<h1>Tus ofertas de Instagram, frente a la gente que está cerca y con hambre.</h1>
+<p>Comilón es la app que junta las ofertas que los locales publican en redes sociales con los descuentos de tarjetas, y se las muestra a quien busca dónde comer a pasos de tu local.</p>
+<a class="btn" href="#inscribete">Súmate gratis a la lista</a>
+</div>
+<div class="phone" role="img" aria-label="Maqueta de la app Comilón mostrando un top 3 de ofertas cercanas">
+<div class="screen">
+<small>Almuerzo · menú del día · cerca de ti</small>
+<div class="sc-title">Tu top 3</div>
+<div class="offer top1"><div class="pct">2x1</div><div><b>Tu local aquí</b><span>Oferta de hoy en Instagram · 4 min a pie</span><br><em class="tag">Destacado</em></div></div>
+<div class="offer"><div class="pct">30%</div><div><b>Café de la esquina</b><span>Con tarjeta · 7 min a pie</span></div></div>
+<div class="offer"><div class="pct">$5.990</div><div><b>Menú casero</b><span>Oferta de hoy · 9 min a pie</span></div></div>
+</div>
+</div>
+</div>
+</div>
+</header>
+
+<style>
+.band{padding:72px 0}
+.band h2{font-size:clamp(30px,4.4vw,44px);max-width:20em}
+.lead{color:var(--mut);font-size:18px;max-width:40em;margin:14px 0 36px}
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.step{background:var(--card);border:2px solid var(--line);border-radius:24px;padding:26px}
+.num{width:48px;height:48px;border-radius:24px;background:var(--blue);color:#fff;display:grid;place-items:center;font:700 22px 'Space Grotesk',sans-serif;margin-bottom:16px}
+.step h3{font-size:22px;margin-bottom:8px}
+.step p{margin:0;color:var(--mut)}
+@media(max-width:820px){.steps{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="como">
+<div class="wrap">
+<h2>Tú publicas como siempre. Comilón hace el resto.</h2>
+<p class="lead">No tienes que aprender otra plataforma ni subir nada dos veces.</p>
+<div class="steps">
+<div class="step"><div class="num">1</div><h3>Publicas tu oferta</h3><p>En tu Instagram, como ya lo haces: menú del día, 2x1, happy hour o promo de fin de semana.</p></div>
+<div class="step"><div class="num">2</div><h3>La detectamos</h3><p>Comilón lee las publicaciones de los locales inscritos y ordena cada oferta por tipo de comida, precio y horario.</p></div>
+<div class="step"><div class="num">3</div><h3>Te encuentran</h3><p>Quien busca dónde comer cerca ve tu oferta, con los minutos para llegar y el mapa para ir directo.</p></div>
+</div>
+</div>
+</section>
+
+<style>
+.yel{background:var(--yel);color:#14161F}
+.ben{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:32px}
+.ben div{background:#fff;border-radius:22px;padding:24px}
+.ben h3{font-size:21px;margin-bottom:6px}
+.ben p{margin:0;color:#4A4F5E}
+.free{margin-top:28px;font:700 22px 'Space Grotesk',sans-serif}
+@media(max-width:700px){.ben{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band yel" id="beneficios">
+<div class="wrap">
+<h2>Lo que gana tu local</h2>
+<div class="ben">
+<div><h3>Clientes que están cerca</h3><p>Te muestran a personas a pocos minutos, justo cuando deciden dónde comer.</p></div>
+<div><h3>Tus ofertas no se pierden</h3><p>Una historia de Instagram dura 24 horas y la ven tus seguidores. En Comilón la ve gente nueva.</p></div>
+<div><h3>Reseñas de clientes</h3><p>Quienes van gracias a Comilón dejan su opinión, y eso atrae a los siguientes.</p></div>
+<div><h3>Sin trabajo extra</h3><p>Sigues publicando en tus redes; nosotros llevamos la oferta a la app.</p></div>
+</div>
+<p class="free">Gratis durante el lanzamiento, en Concepción y Santiago.</p>
+</div>
+</section>
+
+<style>
+.formwrap{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:40px;align-items:start}
+form{background:var(--card);border:2px solid var(--line);border-radius:28px;padding:28px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+label{display:flex;flex-direction:column;gap:6px;font-weight:600;font-size:15px}
+.full{grid-column:1/-1}
+input,select,textarea{font:16px Inter,sans-serif;min-height:48px;padding:10px 14px;border-radius:12px;border:2px solid var(--line);background:var(--bg);color:var(--ink)}
+textarea{min-height:90px;resize:vertical}
+.check{flex-direction:row;align-items:flex-start;gap:10px;font-weight:500}
+.check input{min-height:auto;width:22px;height:22px;margin-top:2px;flex:none}
+.msg{grid-column:1/-1;margin:0;font-weight:600}
+.msg.ok{color:light-dark(#0b6b3a,#6fe0a3)}.msg.err{color:var(--red)}
+.side p{color:var(--mut)}
+@media(max-width:820px){.formwrap,form{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="inscribete">
+<div class="wrap formwrap">
+<div class="side">
+<h2>Súmate a la lista de espera</h2>
+<p class="lead">Te avisamos antes del lanzamiento para que tu local aparezca desde el primer día. Toma un minuto.</p>
+<p>Solo usamos estos datos para contactarte por Comilón.</p>
+</div>
+<form id="f" novalidate>
+<label class="full">Nombre del local<input id="local" name="local" required autocomplete="organization"></label>
+<label>Comuna<select id="comuna" name="comuna" required>
+<option value="">Elige una</option>
+<option>Concepción</option><option>Talcahuano</option><option>San Pedro de la Paz</option><option>Chiguayante</option><option>Hualpén</option><option>Coronel</option><option>Penco</option>
+<option>Santiago</option><option>Providencia</option><option>Las Condes</option><option>Ñuñoa</option><option>Vitacura</option><option>Otra</option>
+</select></label>
+<label>Instagram del local<input id="instagram" name="instagram" placeholder="@tulocal" required></label>
+<label>Tipo de comida<input id="tipo" name="tipo" placeholder="Sushi, menú casero, café…"></label>
+<label>¿Qué ofertas publicas?<select id="ofertas" name="ofertas">
+<option value="">Elige una</option><option>Menú del día</option><option>2x1 / happy hour</option><option>Promos de fin de semana</option><option>Descuentos con tarjeta</option><option>Aún no publico ofertas</option>
+</select></label>
+<label>Tu nombre<input id="nombre" name="nombre" required autocomplete="name"></label>
+<label>Cargo<input id="cargo" name="cargo" placeholder="Dueño, administrador…"></label>
+<label>WhatsApp<input id="whatsapp" name="whatsapp" type="tel" placeholder="+56 9 1234 5678" required autocomplete="tel"></label>
+<label>Correo<input id="correo" name="correo" type="email" autocomplete="email"></label>
+<label class="check full"><input id="acepta" name="acepta" type="checkbox" required>Acepto que Comilón me contacte por WhatsApp o correo sobre el lanzamiento.</label>
+<button class="btn full" type="submit" id="send">Inscribir mi local</button>
+<p class="msg" id="msg" role="status" aria-live="polite"></p>
+</form>
+</div>
+</section>
+
+<style>
+.ink{background:#14161F;color:#fff}
+.users{display:flex;flex-wrap:wrap;gap:24px;align-items:center;justify-content:space-between}
+.users h2{color:#fff}
+.users p{color:#c9ccd6;margin:10px 0 0}
+footer{padding:28px 0;font-size:14px;color:var(--mut)}
+footer .wrap{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between}
+</style>
+<section class="band ink">
+<div class="wrap users">
+<div><h2>¿Buscas dónde comer?</h2><p>La app llega muy pronto a Google Play. Lo que te gusta, en oferta y cerca tuyo.</p></div>
+<a class="btn" href="https://www.instagram.com/comilon.cl/">Síguenos en Instagram</a>
+</div>
+</section>
+<footer><div class="wrap"><span>© 2026 Comilón · comilon.cl</span><span>Instagram y TikTok: @comilon.cl</span></div></footer>
+
+<script>
+{
+  // Pega aquí la URL de la aplicación web de Google Apps Script (termina en /exec).
+  const SCRIPT_URL = '';
+  const f = document.getElementById('f'), msg = document.getElementById('msg'), btn = document.getElementById('send');
+  const say = (t, ok) => { msg.textContent = t; msg.className = 'msg ' + (ok ? 'ok' : 'err'); };
+  f.addEventListener('submit', async e => {
+    e.preventDefault();
+    const need = ['local','comuna','instagram','nombre','whatsapp'];
+    const miss = need.find(id => !document.getElementById(id).value.trim());
+    if (miss) { say('Completa los campos obligatorios: local, comuna, Instagram, nombre y WhatsApp.', false); document.getElementById(miss).focus(); return; }
+    if (!document.getElementById('acepta').checked) { say('Marca la casilla para que podamos contactarte.', false); return; }
+    if (!SCRIPT_URL) { say('Las inscripciones abren en unos días. Mientras tanto, escríbenos por Instagram a @comilon.cl.', false); return; }
+    const data = new URLSearchParams(new FormData(f));
+    data.set('acepta', 'Sí');
+    btn.disabled = true; btn.textContent = 'Enviando…';
+    try {
+      await fetch(SCRIPT_URL, { method: 'POST', mode: 'no-cors', body: data });
+      say('¡Listo! Tu local quedó en la lista. Te escribiremos antes del lanzamiento.', true);
+      f.reset();
+    } catch (err) {
+      say('No se pudo enviar. Revisa tu conexión e inténtalo de nuevo.', false);
+    }
+    btn.disabled = false; btn.textContent = 'Inscribir mi local';
+  });
+}
+</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>
