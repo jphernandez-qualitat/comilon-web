@@ -53,7 +53,7 @@ a{color:inherit}
 <a class="brand" href="#">
 <svg width="40" height="40" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="12" fill="none" stroke="#fff" stroke-width="6"/><g stroke="#fff" stroke-width="2.6" stroke-linecap="round" fill="none"><line x1="8.5" y1="7" x2="8.5" y2="41"/><line x1="6" y1="7" x2="6" y2="16"/><line x1="11" y1="7" x2="11" y2="16"/></g><path d="M41 41 L41 7 Q36.5 11 36.5 20 L41 20 Z" fill="#fff" stroke="#fff" stroke-width="2.6" stroke-linejoin="round"/></svg>
 Comilón</a>
-<nav aria-label="Secciones"><a href="#como">Cómo funciona</a><a href="#beneficios">Beneficios</a><a href="#inscribete">Inscríbete</a></nav>
+<nav aria-label="Secciones"><a href="#como">Cómo funciona</a><a href="#beneficios">Beneficios</a><a href="#inscribete">Inscríbete</a><a class="ico" href="https://www.instagram.com/comilon.cl/" target="_blank" rel="noopener" aria-label="Instagram de Comilón"><svg viewBox="0 0 24 24" width="20" height="20"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.5" cy="6.5" r="1.3" fill="currentColor"/></svg></a><a class="ico" href="https://www.facebook.com/profile.php?id=61597775102961" target="_blank" rel="noopener" aria-label="Facebook de Comilón"><svg viewBox="0 0 24 24" width="20" height="20"><path fill="currentColor" d="M14 8h3V4h-3c-2.8 0-4.5 1.8-4.5 4.6V11H7v4h2.5v6h4v-6h3l.5-4h-3.5V9c0-.6.4-1 1-1z"/></svg></a></nav>
 </div>
 <div class="hero">
 <div>
@@ -170,15 +170,17 @@ textarea{min-height:90px;resize:vertical}
 .users h2{color:#fff}
 .users p{color:#c9ccd6;margin:10px 0 0}
 footer{padding:28px 0;font-size:14px;color:var(--mut)}
+nav .ico{display:inline-flex;align-items:center}@media(max-width:600px){nav .ico{display:none}}
+.soc{display:flex;gap:12px;flex-wrap:wrap}.soc .btn{display:inline-flex;align-items:center;gap:8px}.fsoc a{color:inherit;font-weight:600}
 footer .wrap{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between}
 </style>
 <section class="band ink">
 <div class="wrap users">
 <div><h2>¿Buscas dónde comer?</h2><p>La app llega muy pronto a Google Play. Lo que te gusta, en oferta y cerca tuyo.</p></div>
-<a class="btn" href="https://www.instagram.com/comilon.cl/">Síguenos en Instagram</a>
+<div class="soc"><a class="btn" href="https://www.instagram.com/comilon.cl/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.5" cy="6.5" r="1.3" fill="currentColor"/></svg> Instagram</a><a class="btn" href="https://www.facebook.com/profile.php?id=61597775102961" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M14 8h3V4h-3c-2.8 0-4.5 1.8-4.5 4.6V11H7v4h2.5v6h4v-6h3l.5-4h-3.5V9c0-.6.4-1 1-1z"/></svg> Facebook</a></div>
 </div>
 </section>
-<footer><div class="wrap"><span>© 2026 Comilón · comilon.cl</span><span>Instagram y TikTok: @comilon.cl</span></div></footer>
+<footer><div class="wrap"><span>© 2026 Comilón · comilon.cl</span><span class="fsoc">Síguenos: <a href="https://www.instagram.com/comilon.cl/" target="_blank" rel="noopener">Instagram</a> · <a href="https://www.facebook.com/profile.php?id=61597775102961" target="_blank" rel="noopener">Facebook</a> · <a href="https://www.tiktok.com/@comilon.cl" target="_blank" rel="noopener">TikTok</a></span></div></footer>
 
 <script>
 {
