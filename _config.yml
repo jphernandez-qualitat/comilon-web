@@ -1,0 +1,4 @@
+exclude:
+  - lector
+  - apps-script.gs
+  - README.md

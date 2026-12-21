@@ -1,0 +1,57 @@
+name: Lector de ofertas de Instagram
+
+on:
+  schedule:
+    # Cada 3 horas, de 9:17 a 21:17 hora de Chile (UTC-3).
+    - cron: "17 12,15,18,21,0 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: lector
+  cancel-in-progress: false
+
+jobs:
+  leer:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+
+      - name: Revisar que esté conectado a Meta
+        id: check
+        env:
+          META_TOKEN: ${{ secrets.META_TOKEN }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+        run: |
+          if [ -z "$META_TOKEN" ] || [ -z "$IG_USER_ID" ]; then
+            echo "Aún no hay conexión con Meta (faltan los secretos META_TOKEN e IG_USER_ID)."
+            echo "listo=no" >> $GITHUB_OUTPUT
+          else
+            echo "listo=si" >> $GITHUB_OUTPUT
+          fi
+
+      - uses: actions/setup-python@v5
+        if: steps.check.outputs.listo == 'si'
+        with:
+          python-version: "3.12"
+
+      - name: Leer posts y extraer ofertas
+        if: steps.check.outputs.listo == 'si'
+        env:
+          META_TOKEN: ${{ secrets.META_TOKEN }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: |
+          pip install -q -r lector/requirements.txt
+          cd lector && python leer.py
+
+      - name: Publicar ofertas.json
+        if: steps.check.outputs.listo == 'si'
+        run: |
+          git config user.name "Lector Comilón"
+          git config user.email "lector@comilon.cl"
+          git add ofertas.json lector/cache.json
+          git diff --cached --quiet || git commit -m "Ofertas actualizadas $(TZ=America/Santiago date '+%d-%m %H:%M')"
+          git push
